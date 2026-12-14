@@ -1,0 +1,20 @@
+# Build artifacts
+bin/
+obj/
+out/
+publish/
+
+# IDE & editor files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs & local runtime config
+*.log
+settings.json
+Thumbs.db
+.DS_Store
